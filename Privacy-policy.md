@@ -1,0 +1,1 @@
+Mandelbrot Maps is an old student project. It does not collect any user data and, if it did, I wouldn't sell it anyway.
